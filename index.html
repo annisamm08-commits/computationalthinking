@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Game Berpikir Komputasional</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap');
+
+    body {
+      font-family: 'Nunito', sans-serif;
+      background: linear-gradient(to bottom right, #e0f2fe, #fef9c3);
+    }
+
+    .title-gradient {
+      background: linear-gradient(to right, #1e3a8a, #facc15);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      border-radius: 1rem;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .card:hover {
+      transform: translateY(-6px) scale(1.02);
+      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .card-header {
+      background-color: rgba(255, 255, 255, 0.25);
+      backdrop-filter: blur(6px);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col items-center p-6">
+
+  <header class="text-center mb-10">
+    <h1 class="text-5xl font-extrabold title-gradient mb-4">Game Berpikir Komputasional</h1>
+    <p class="text-gray-700 text-lg max-w-xl mx-auto">Pilih salah satu materi untuk mulai bermain dan belajar tentang konsep berpikir komputasional!</p>
+  </header>
+
+  <main class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 w-full max-w-6xl">
+
+    <!-- Dekomposisi -->
+    <a href="dekomposisi.html" class="card bg-blue-200 p-6 text-center">
+      <div class="card-header rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+        <img src="https://img.icons8.com/ios-filled/50/000000/lego.png" alt="dekomposisi"/>
+      </div>
+      <h2 class="text-xl font-bold text-blue-900">Dekomposisi</h2>
+      <p class="text-gray-700 mt-2">Pecah masalah besar menjadi bagian-bagian kecil yang mudah diselesaikan.</p>
+    </a>
+
+    <!-- Pengenalan Pola -->
+    <a href="pengenalan_pola.html" class="card bg-yellow-200 p-6 text-center">
+      <div class="card-header rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+        <img src="https://img.icons8.com/ios-filled/50/000000/depth.png" alt="pola"/>
+      </div>
+      <h2 class="text-xl font-bold text-yellow-900">Pengenalan Pola</h2>
+      <p class="text-gray-700 mt-2">Cari kemiripan dalam masalah untuk menemukan solusi yang efisien.</p>
+    </a>
+
+    <!-- Abstraksi -->
+    <a href="abstraksi.html" class="card bg-blue-100 p-6 text-center">
+      <div class="card-header rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+        <img src="https://img.icons8.com/ios-filled/50/000000/idea.png" alt="abstraksi"/>
+      </div>
+      <h2 class="text-xl font-bold text-blue-800">Abstraksi</h2>
+      <p class="text-gray-700 mt-2">Fokus pada hal penting, hilangkan informasi yang tidak relevan.</p>
+    </a>
+
+    <!-- Algoritma -->
+    <a href="algoritma.html" class="card bg-yellow-100 p-6 text-center">
+      <div class="card-header rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+        <img src="https://img.icons8.com/ios-filled/50/000000/flow-chart.png" alt="algoritma"/>
+      </div>
+      <h2 class="text-xl font-bold text-yellow-800">Algoritma</h2>
+      <p class="text-gray-700 mt-2">Rancang langkah sistematis dan berurutan untuk menyelesaikan tugas.</p>
+    </a>
+
+  </main>
+
+  <footer class="mt-16 text-sm text-gray-600 text-center">
+    © 2025 SMPIT Modern BIS | Belajar Komputasional Lebih Seru
+  </footer>
+
+</body>
+</html>
